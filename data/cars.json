@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "brand": "Toyota",
+    "model": "Sedan",
+    "year": 2022,
+    "pricePerDay": 35,
+    "image": "/images/toyota_sedan.svg",
+    "category": "Compacte",
+    "transmission": "Manuel",
+    "fuel": "Essence",
+    "description": "Toyota Sedan 2022 confortable et économique.",
+    "availability": true
+  },
+  {
+    "id": 2,
+    "brand": "Mercedes",
+    "model": "Sport",
+    "year": 2022,
+    "pricePerDay": 50,
+    "image": "/images/mercedes_sport.svg",
+    "category": "Sport",
+    "transmission": "Automatique",
+    "fuel": "Essence",
+    "description": "Mercedes Sport 2022 performant.",
+    "availability": true
+  },
+  {
+    "id": 3,
+    "brand": "Porsche",
+    "model": "SUV",
+    "year": 2022,
+    "pricePerDay": 40,
+    "image": "/images/porsche_suv.svg",
+    "category": "SUV",
+    "transmission": "Automatique",
+    "fuel": "Essence",
+    "description": "Porsche SUV haut de gamme.",
+    "availability": true
+  }
+]
